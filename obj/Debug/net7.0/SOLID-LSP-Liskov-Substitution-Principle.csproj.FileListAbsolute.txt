@@ -1,0 +1,14 @@
+C:\Users\nk812\Downloads\LSP-Complete-CodeRepo\SOLID-LSP-Liskov-Substitution-Principle\bin\Debug\net7.0\SOLID-LSP-Liskov-Substitution-Principle.exe
+C:\Users\nk812\Downloads\LSP-Complete-CodeRepo\SOLID-LSP-Liskov-Substitution-Principle\bin\Debug\net7.0\SOLID-LSP-Liskov-Substitution-Principle.deps.json
+C:\Users\nk812\Downloads\LSP-Complete-CodeRepo\SOLID-LSP-Liskov-Substitution-Principle\bin\Debug\net7.0\SOLID-LSP-Liskov-Substitution-Principle.runtimeconfig.json
+C:\Users\nk812\Downloads\LSP-Complete-CodeRepo\SOLID-LSP-Liskov-Substitution-Principle\bin\Debug\net7.0\SOLID-LSP-Liskov-Substitution-Principle.dll
+C:\Users\nk812\Downloads\LSP-Complete-CodeRepo\SOLID-LSP-Liskov-Substitution-Principle\bin\Debug\net7.0\SOLID-LSP-Liskov-Substitution-Principle.pdb
+C:\Users\nk812\Downloads\LSP-Complete-CodeRepo\SOLID-LSP-Liskov-Substitution-Principle\obj\Debug\net7.0\SOLID-LSP-Liskov-Substitution-Principle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nk812\Downloads\LSP-Complete-CodeRepo\SOLID-LSP-Liskov-Substitution-Principle\obj\Debug\net7.0\SOLID-LSP-Liskov-Substitution-Principle.AssemblyInfoInputs.cache
+C:\Users\nk812\Downloads\LSP-Complete-CodeRepo\SOLID-LSP-Liskov-Substitution-Principle\obj\Debug\net7.0\SOLID-LSP-Liskov-Substitution-Principle.AssemblyInfo.cs
+C:\Users\nk812\Downloads\LSP-Complete-CodeRepo\SOLID-LSP-Liskov-Substitution-Principle\obj\Debug\net7.0\SOLID-LSP-Liskov-Substitution-Principle.csproj.CoreCompileInputs.cache
+C:\Users\nk812\Downloads\LSP-Complete-CodeRepo\SOLID-LSP-Liskov-Substitution-Principle\obj\Debug\net7.0\SOLID-LSP-Liskov-Substitution-Principle.dll
+C:\Users\nk812\Downloads\LSP-Complete-CodeRepo\SOLID-LSP-Liskov-Substitution-Principle\obj\Debug\net7.0\refint\SOLID-LSP-Liskov-Substitution-Principle.dll
+C:\Users\nk812\Downloads\LSP-Complete-CodeRepo\SOLID-LSP-Liskov-Substitution-Principle\obj\Debug\net7.0\SOLID-LSP-Liskov-Substitution-Principle.pdb
+C:\Users\nk812\Downloads\LSP-Complete-CodeRepo\SOLID-LSP-Liskov-Substitution-Principle\obj\Debug\net7.0\SOLID-LSP-Liskov-Substitution-Principle.genruntimeconfig.cache
+C:\Users\nk812\Downloads\LSP-Complete-CodeRepo\SOLID-LSP-Liskov-Substitution-Principle\obj\Debug\net7.0\ref\SOLID-LSP-Liskov-Substitution-Principle.dll
